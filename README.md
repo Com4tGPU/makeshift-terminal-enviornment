@@ -6,6 +6,6 @@ Allows users to run terminal commands while changing how the terminal looks like
 
 ## example
 
-![picture of program](Resources/PICTURES/terminal.png)
+![picture of program](Resources/PICTURES/terminal-preview.png)
 
 The program whilst running
