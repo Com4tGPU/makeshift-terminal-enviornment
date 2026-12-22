@@ -20,9 +20,15 @@ int main() {
     std::string command;
 
     while (true) {
-        std::cout << user << "@" << computer << " "
-            << std::filesystem::current_path().string()
-            << " $ " << std::flush;
+        std::cout 
+            << "\033[1m\033[38;2;255;255;0m" // Bold Yellow
+            << user // Username
+            << "\033[38;2;255;255;255m@\033[38;2;0;255;0m" // White @ Green
+            << computer // Hostname
+            << "\033[38;2;255;255;255m:\033[38;2;0;255;255m" // White : Cyan
+            << std::filesystem::current_path().string() // Current path
+            << "\033[38;2;255;255;255m$\033[0m " // White $, Then reset formatting
+            << std::flush;
 
         if (!std::getline(std::cin, command) ||
             command == "exit" || command == "quit") {
